@@ -216,4 +216,4 @@ elif st.session_state['current_page'] == "ESG":
 
 # Footer Minimalis
 st.divider()
-st.caption("PaneliQ v2.5 - Berizin & Diawasi OJK (POJK No. 57/2020) | Final Exam AKWP2014")
+st.caption("PaneliQ v1.1")
